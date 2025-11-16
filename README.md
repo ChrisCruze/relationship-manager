@@ -138,6 +138,10 @@ Base URL: https://api.airtable.com/v0
 - Vision Document (see docs/)
 - Database Schema (see docs/)
 - API Reference (see docs/)
+- **BMAD Method Plans**
+  - Phase 1 – Analysis & Requirements (`docs/bmad/phase-1-analysis.md`)
+  - Phase 2 – Planning / PRD (`docs/bmad/phase-2-planning.md`)
+  - Phase 3 – Solutioning / Technical Design (`docs/bmad/phase-3-solutioning.md`)
 
 ## 🤝 Contributing
 
